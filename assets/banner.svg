@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+  <title id="t">CYB VI by CYB STUDIO</title>
+  <desc id="d">Next-generation PC compatibility and platform conversion. 60+ FPS performance target.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04060D"/>
+      <stop offset="0.55" stop-color="#0A1022"/>
+      <stop offset="1" stop-color="#150B2E"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#1A2447" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="halo" cx="0.18" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1280" height="420" fill="url(#halo)"/>
+
+  <!-- diagonal light beams -->
+  <g opacity="0.9">
+    <polygon points="620,0 700,0 420,420 340,420" fill="url(#beam)" opacity="0.35"/>
+    <polygon points="960,0 990,0 710,420 680,420" fill="url(#beam)" opacity="0.30"/>
+    <polygon points="1180,0 1196,0 916,420 900,420" fill="url(#beam)" opacity="0.25"/>
+  </g>
+
+  <!-- emblem -->
+  <g transform="translate(170 205)" filter="url(#glow)">
+    <polygon points="0,-118 102,-59 102,59 0,118 -102,59 -102,-59" fill="#070B18" stroke="url(#ac)" stroke-width="7"/>
+    <polygon points="0,-92 80,-46 80,46 0,92 -80,46 -80,-46" fill="none" stroke="#1E2B5A" stroke-width="2"/>
+    <path d="M44,-34 A52,52 0 1 0 44,34" fill="none" stroke="url(#ac)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M-6,-14 L12,0 L-6,14" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="330" y="232" font-size="148" font-weight="800" letter-spacing="6" fill="#FFFFFF" filter="url(#glow)">CYB <tspan fill="url(#ac)">VI</tspan></text>
+    <rect x="334" y="252" width="150" height="5" rx="2.5" fill="url(#ac)"/>
+    <text x="334" y="298" font-size="30" font-weight="600" letter-spacing="11" fill="#9FB3E8">BY CYB STUDIO</text>
+    <text x="334" y="345" font-size="25" font-weight="400" fill="#C9D4F5">Next-generation PC compatibility and platform conversion.</text>
+  </g>
+
+  <!-- target pill -->
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <rect x="334" y="368" width="456" height="34" rx="17" fill="#0B1330" stroke="url(#ac)" stroke-width="2"/>
+    <text x="356" y="391" font-size="17" font-weight="700" letter-spacing="1.5" fill="#00E5FF">60+ FPS — PERFORMANCE TARGET</text>
+    <text x="640" y="391" font-size="14" font-weight="400" fill="#8FA2D6">goal, not a measured result</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+# This repository is documentation only. Block anything that must never be published.
+*.exe
+*.dll
+*.pdb
+*.dmp
+*.bin
+*.pkg
+*.xvc
+*.rpf
+*.rs
+*.cs
+*.cpp
+*.h
+*.log
+*.sav
+*.env
+.env*
+*.key
+*.pem
+*.zip
+*.7z
+*.rar
+Thumbs.db
+.DS_Store
