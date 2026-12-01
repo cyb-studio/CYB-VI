@@ -58,8 +58,8 @@
 
   <!-- target pill -->
   <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
-    <rect x="334" y="368" width="456" height="34" rx="17" fill="#0B1330" stroke="url(#ac)" stroke-width="2"/>
+    <rect x="334" y="368" width="600" height="34" rx="17" fill="#0B1330" stroke="url(#ac)" stroke-width="2"/>
     <text x="356" y="391" font-size="17" font-weight="700" letter-spacing="1.5" fill="#00E5FF">60+ FPS — PERFORMANCE TARGET</text>
-    <text x="640" y="391" font-size="14" font-weight="400" fill="#8FA2D6">goal, not a measured result</text>
+    <text x="730" y="391" font-size="14" font-weight="400" fill="#8FA2D6">goal, not a measured result</text>
   </g>
 </svg>
