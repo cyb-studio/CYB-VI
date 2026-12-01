@@ -2,6 +2,11 @@
 
 This page is the public record of CYB VI's tracking request to [PortWatch VI](https://portwatch-vi.xyz/) ([repository](https://github.com/4lwayz/portwatch-vi)). It is written to fit PortWatch's own rules: evidence-based scoring, no download links, no game files, self-reported claims labelled as such.
 
+## Submission
+
+- Issue: <https://github.com/4lwayz/portwatch-vi/issues/406> (opened 2 December 2026)
+- Status: **open, awaiting maintainer review.** No listing, score or rank has been granted.
+
 ## Request
 
 | Field | Value |

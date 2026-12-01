@@ -172,7 +172,7 @@ No dates. Order reflects dependency, not a schedule.
 ## 🤝 Community and tracking
 
 - **Discord (official, primary):** **<https://discord.gg/MFzUYYh4UA>** — news, progress, test calls, support.
-- **PortWatch VI:** CYB VI is being submitted for tracking as a **private build** ([details](docs/PORTWATCH.md)). The engineering source is not public, so CYB VI does not claim a public ranking.
+- **PortWatch VI:** a private-build listing request is open ([issue #406](https://github.com/4lwayz/portwatch-vi/issues/406), awaiting review; [details](docs/PORTWATCH.md)). The engineering source is not public, so CYB VI does not claim a public ranking.
 - **Testing:** there is no public test build. Test opportunities will be announced in Discord.
 
 ## ❓ FAQ
