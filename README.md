@@ -45,16 +45,17 @@ It is built on the **VIctory** runtime (GPL-3.0-or-later) and adds substantial i
   <sub>CYB VI Launcher — interface preview.</sub>
 </p>
 
-The **CYB VI Launcher** is the single front door to CYB VI on Windows:
+The **CYB VI Launcher** is the single front door to CYB VI on Windows. Version **0.7.2** is the live private-beta build.
 
-- **Game discovery** — finds your local game files and leaves them where they are.
-- **Signed downloads** — runtime and shader packs are hash-verified and resumable.
-- **Automatic preparation** — translates shaders and records pipeline recipes on your own PC.
-- **Live activity log** — every step of preparation is visible, with filters, search and export.
-- **Discord-verified access** — the beta is open to the community through Discord.
-- **Updates** — the launcher checks for verified updates and stages them side by side.
+- **Discord-gated beta** — a bot on the [official Discord](https://discord.gg/MFzUYYh4UA) hands the Beta Tester role from a self-service button.
+- **Signed releases** — launcher updates and the engine release are signed; every download is hash- and signature-verified.
+- **Device binding** — each permit is sealed to the player’s PC; stolen credentials cannot be used elsewhere. Two devices per account, staff can reset.
+- **Engine at rest is encrypted** — the engine executable on disk is a DPAPI-sealed `.cyb` vault bound to the device, decrypted into a per-session folder at play time only.
+- **Game discovery and self-repair** — finds and re-finds the player’s game folder, restores any damaged engine file from the signed package without a redownload.
+- **Automatic preparation** — translates shaders and records pipeline recipes locally; live activity log with filters, search and export.
+- **Auto-updates** — in-place with rollback; one setup handles install, upgrade and uninstall per user.
 
-Launcher releases and announcements go to **[the Discord](https://discord.gg/MFzUYYh4UA)** first.
+Launcher releases and announcements go to **[the Discord](https://discord.gg/MFzUYYh4UA)** first. See [docs/STATUS.md](docs/STATUS.md).
 
 ## Engineering evidence
 
