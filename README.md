@@ -72,6 +72,30 @@ Launcher releases and announcements go to **[the Discord](https://discord.gg/cyb
 
 Launcher and MVI app distribution go through **[discord.gg/cybvi](https://discord.gg/cybvi)**.
 
+## How CYB VI compares
+
+Each project in this space is a compatibility layer that runs an Xbox Series title on Windows. They share a public lineage (most descend from the VIctory runtime, GPL-3.0-or-later). CYB VI's engineering goals are stability, measured performance on mid-range hardware, correct upstream credits, and a real multiplayer platform.
+
+| | Multiplayer | Measured FPS published | Upstream credits preserved | Installer / launcher | Open source |
+|---|:---:|:---:|:---:|:---:|:---:|
+| **CYB VI** (CYB STUDIO) | ✅ MVI 0.16.13 live on 2 PCs | ✅ 28–33 native, 100–130 DLSS FG 4x (RTX 5060 Ti) | ✅ Full NOTICE.md (10+ upstream projects, 40+ contributors) | ✅ Discord-gated signed launcher 0.7.2 | ✅ GPL-3.0-or-later |
+| VIctory | ❌ | partial self-reports | ✅ (original) | ❌ | ✅ GPL-3.0 |
+| VIctory-NVIDIA | ❌ | partial self-reports | ✅ (declared fork) | ❌ | ✅ GPL-3.0 |
+| Darner | ❌ | 16–18 city on RTX 5070 (self-reported) | ✅ | ❌ | ✅ GPL-3.0 |
+| DexNom (AMD) | ❌ | partial self-reports | ❌ no NOTICE | ❌ | ✅ GPL-3.0 |
+| VODKA | ❌ | not reported | ❌ no NOTICE | ❌ | ✅ GPL-3.0 |
+| Leonida | ❌ | not reported | n/a (different approach) | ❌ | ✅ |
+
+*Sources: PortWatch VI's public tracker snapshot of 11 December 2026 and CYB STUDIO's own engineering records. Values marked "self-reported" come from upstream project READMEs.*
+
+### What CYB VI adds that no other fork ships
+
+- **MVI multiplayer** — server-authoritative world, shared damage/death/respawn, passenger seating, Discord-native sign-in.
+- **Launcher 0.7.2** — Discord-gated private beta, signed releases, DPAPI-sealed engine at rest, auto-update with rollback.
+- **Measured performance published with its evidence** — RTX 5060 Ti figures with the session and build identified.
+- **NOTICE.md intact** — every upstream project and contributor named in the engine package.
+
+
 ## Engineering evidence
 
 Figures come from CYB STUDIO's engineering records, with the kind of evidence stated for each.
