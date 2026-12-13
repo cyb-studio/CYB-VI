@@ -1,0 +1,12 @@
+Short (120 chars):
+CYB VI runs GTA VI on PC with DLSS frame generation (100 to 130 FPS) and has the first real multiplayer for the title.
+
+Medium (280 chars, X limit):
+CYB VI is an open source compatibility layer that runs Grand Theft Auto VI on PC with Direct3D 12. Measured 28 to 33 FPS native on an RTX 5060 Ti, 100 to 130 FPS with DLSS frame generation 4x. Includes MVI, the first multiplayer platform for the title. GPL-3.0-or-later. discord.gg/cybvi
+
+Long (press/articles):
+CYB VI is an independent engineering effort by CYB STUDIO that runs Grand Theft Auto VI on Windows through a Direct3D 12 compatibility layer. It is built on the VIctory runtime (GPL-3.0-or-later) and adds substantial original work: the Sparse Memory Mirror, a memory governor, a streaming ledger, offline shader and asset conversion, ray-tracing planning, session telemetry, a signed launcher, and MVI, the first multiplayer platform for the title. Measurements taken on an RTX 5060 Ti on 13 December 2026 report an average 28 FPS native (peaks 33) and 100 to 130 FPS with DLSS frame generation 4x. The engine target is 60+ FPS native. Upstream credits are preserved in the engine package's NOTICE.md (VIctory, VODKA, Darner, larp-amd, ViceHook, VI:MP, ScriptHook VI, libopus, and more than 40 contributors). CYB VI is distributed through a Discord-gated private beta.
+
+Public page: https://github.com/cyb-studio/CYB-VI
+Discord: https://discord.gg/cybvi
+License: GPL-3.0-or-later
