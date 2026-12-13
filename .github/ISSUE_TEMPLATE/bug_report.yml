@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a problem with CYB VI or MVI multiplayer
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report. Before you file, please join the Discord (discord.gg/cybvi) and ask in `#support` — many problems have a one-line fix.
+  - type: input
+    id: version
+    attributes:
+      label: Version (engine + MVI)
+      description: From the launcher's title bar, for example `CYB 0.63.9 / MVI 0.16.13`
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware
+      description: CPU, GPU, RAM, OS build (right-click Windows, About)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, what did you get.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Attach `%LOCALAPPDATA%\CYB\MVI\logs` as a zip (agent.log, engine-*.log, launch.log). Redact anything personal before uploading.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checklist
+      options:
+        - label: I am not posting anything from the game's own files
+          required: true
+        - label: I have read the troubleshooting section
+          required: true
