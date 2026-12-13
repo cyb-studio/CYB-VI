@@ -1,0 +1,28 @@
+title: "CYB VI — multiplayer for GTA VI on PC"
+description: "CYB VI runs an Xbox Series title on PC through Direct3D 12. MVI 0.16.13 live. 28-33 FPS native (100-130 with DLSS frame generation 4x) on RTX 5060 Ti. Discord-gated beta."
+url: "https://cyb-studio.github.io"
+baseurl: "/CYB-VI"
+
+author: CYB STUDIO
+twitter:
+  username: cybvi
+  card: summary_large_image
+social:
+  name: CYB STUDIO
+  links:
+    - https://discord.gg/cybvi
+    - https://github.com/cyb-studio/CYB-VI
+
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+sass:
+  style: compressed
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/social-preview.png

@@ -1,0 +1,37 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.page-header {
+  background-color: #0b0915;
+  background-image: linear-gradient(135deg, #0b0915 0%, #342c55 40%, #654cbe 70%, #9348c2 100%);
+}
+
+.btn {
+  color: #fff;
+  border: 1px solid rgba(253, 110, 147, 0.6);
+  background-color: rgba(253, 110, 147, 0.1);
+}
+
+.btn:hover {
+  background-color: rgba(253, 110, 147, 0.25);
+  border-color: #fd6e93;
+}
+
+.main-content a {
+  color: #9348c2;
+}
+
+.main-content h1, .main-content h2, .main-content h3 {
+  color: #0b0915;
+}
+
+.main-content table th {
+  background: #342c55;
+  color: #fff;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(147, 72, 194, 0.3);
+}
