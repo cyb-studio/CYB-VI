@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cyb-studio.github.io/CYB-VI/sitemap.xml
