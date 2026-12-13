@@ -1,14 +1,29 @@
 # CYB VI — status
 
-*Updated 4 December 2026. Self-reported from CYB STUDIO's internal records. Independent verification: available to trackers on request.*
+*Updated 13 December 2026. Self-reported from CYB STUDIO's engineering records. Independent verification: available to PortWatch Lab and other trackers on request.*
 
-Performance **target: 60+ FPS**. Target, not a measured result.
+## Performance — measured (13 December 2026, RTX 5060 Ti)
+
+| | |
+|---|---|
+| Native | **~28 FPS average, peaks ~33 FPS** |
+| DLSS frame generation 4x | **100–130 FPS presented** |
+| Target | 60+ FPS native |
+
+Measurements from a one-PC engineering session on the owner's RTX 5060 Ti with the game running under CYB engine 0.63.9 (beta). Numbers are expected to widen as community testing lands.
+
+## MVI multiplayer
+
+- **MVI 0.16.13 live** with engine 0.63.9 (beta channel, required).
+- Server-authoritative world; smooth remote players (copies p50 0.3–0.6 m from the true position); shared damage, death and respawn; passenger seating; Discord sign-in.
+- Published 13 December 2026. Tested on two PCs the same day.
+- Distribution through **[discord.gg/cybvi](https://discord.gg/cybvi)**.
 
 ## Launcher 0.7.2 (private beta)
 
 | | |
 |---|---|
-| Distribution | Discord-gated private beta through [`#announcements`](https://discord.gg/MFzUYYh4UA); own installer, no third-party installer tool |
+| Distribution | Discord-gated private beta through [`#announcements`](https://discord.gg/cybvi); own installer, no third-party installer tool |
 | Discord bot | Self-service beta role, staff commands and activity logs |
 | Service | Hosted on Railway; HTTPS only; released envelopes carry Ed25519-signed permits and RSA-signed release metadata |
 | Game discovery | Reads the player's own extracted game folder; the launcher finds it on fixed drives when the folder was moved |
@@ -35,7 +50,7 @@ Performance **target: 60+ FPS**. Target, not a measured result.
 ## What is public
 
 - This documentation repository: [`cyb-studio/CYB-VI`](https://github.com/cyb-studio/CYB-VI).
-- Official Discord: [`discord.gg/MFzUYYh4UA`](https://discord.gg/MFzUYYh4UA).
+- Official Discord: [`discord.gg/cybvi`](https://discord.gg/cybvi).
 - PortWatch private-listing request: [`4lwayz/portwatch-vi#406`](https://github.com/4lwayz/portwatch-vi/issues/406).
 
 The launcher binary and Setup are posted in `#announcements` on the Discord server (beta role required). The engine binary is

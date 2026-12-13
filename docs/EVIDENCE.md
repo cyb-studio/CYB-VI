@@ -39,4 +39,4 @@ NVIDIA GeForce RTX 5060 Ti (8 GB) · AMD Ryzen 5 7600 · 32 GB RAM · Windows 11
 ## Notes
 
 - Results from isolated tests are never presented as in-game correctness.
-- Questions about a figure: ask in the [Discord](https://discord.gg/MFzUYYh4UA).
+- Questions about a figure: ask in the [Discord](https://discord.gg/cybvi).

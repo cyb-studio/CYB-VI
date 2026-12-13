@@ -8,7 +8,7 @@ CYB VI has a private-build listing request open with [PortWatch VI](https://port
 | Project | CYB VI |
 | Developer | CYB STUDIO |
 | Public page | <https://github.com/cyb-studio/CYB-VI> |
-| Official Discord | <https://discord.gg/MFzUYYh4UA> |
+| Official Discord | <https://discord.gg/cybvi> |
 | Type | Private build with a Discord-gated launcher beta |
 | Based on | VIctory (GPL-3.0-or-later); see [CREDITS.md](../CREDITS.md) |
 

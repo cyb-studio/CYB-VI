@@ -3,8 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/MFzUYYh4UA"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-fd6e93?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0915"></a>
+  <a href="https://discord.gg/cybvi"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-fd6e93?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0915"></a>
   <a href="https://github.com/cyb-studio/CYB-VI"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-cyb--studio%2FCYB--VI-9348c2?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0915"></a>
+  <img alt="Measured native FPS" src="https://img.shields.io/badge/native-28%E2%80%9333%20FPS%20%7C%20RTX%205060%20Ti-fd6e93?style=for-the-badge&labelColor=0b0915">
+  <img alt="Measured FG FPS" src="https://img.shields.io/badge/with%20DLSS%20FG%204x-100%E2%80%93130%20FPS-9348c2?style=for-the-badge&labelColor=0b0915">
   <img alt="Performance target" src="https://img.shields.io/badge/60%2B%20FPS-performance%20target-f8a92f?style=for-the-badge&labelColor=0b0915">
 </p>
 <p align="center">
@@ -15,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/MFzUYYh4UA"><img src="assets/discord.png" alt="Join the official CYB STUDIO Discord — discord.gg/MFzUYYh4UA" width="100%"></a>
+  <a href="https://discord.gg/cybvi"><img src="assets/discord.png" alt="Join the official CYB STUDIO Discord — discord.gg/cybvi" width="100%"></a>
 </p>
 
 <p align="center">
@@ -36,7 +38,7 @@
 
 It is built on the **VIctory** runtime (GPL-3.0-or-later) and adds substantial independent engineering: the Sparse Memory Mirror, a memory governor, a streaming ledger, offline shader and asset conversion, ray-tracing planning, session telemetry and a dedicated launcher.
 
-> **Performance target: `60+ FPS`.** This is the goal that shapes the engineering. It is a target, not a measured result.
+> **Measured on RTX 5060 Ti (13 December 2026):** native average ~28 FPS, peaks ~33 FPS; with DLSS frame generation 4x, 100–130 FPS presented. The engineering target is 60+ FPS native. Numbers are reported from CYB STUDIO engineering records and are expected to widen as community testing lands.
 
 ## CYB Launcher
 
@@ -47,7 +49,7 @@ It is built on the **VIctory** runtime (GPL-3.0-or-later) and adds substantial i
 
 The **CYB VI Launcher** is the single front door to CYB VI on Windows. Version **0.7.2** is the live private-beta build.
 
-- **Discord-gated beta** — a bot on the [official Discord](https://discord.gg/MFzUYYh4UA) hands the Beta Tester role from a self-service button.
+- **Discord-gated beta** — a bot on the [official Discord](https://discord.gg/cybvi) hands the Beta Tester role from a self-service button.
 - **Signed releases** — launcher updates and the engine release are signed; every download is hash- and signature-verified.
 - **Device binding** — each permit is sealed to the player’s PC; stolen credentials cannot be used elsewhere. Two devices per account, staff can reset.
 - **Engine at rest is encrypted** — the engine executable on disk is a DPAPI-sealed `.cyb` vault bound to the device, decrypted into a per-session folder at play time only.
@@ -55,7 +57,20 @@ The **CYB VI Launcher** is the single front door to CYB VI on Windows. Version *
 - **Automatic preparation** — translates shaders and records pipeline recipes locally; live activity log with filters, search and export.
 - **Auto-updates** — in-place with rollback; one setup handles install, upgrade and uninstall per user.
 
-Launcher releases and announcements go to **[the Discord](https://discord.gg/MFzUYYh4UA)** first. See [docs/STATUS.md](docs/STATUS.md).
+Launcher releases and announcements go to **[the Discord](https://discord.gg/cybvi)** first. See [docs/STATUS.md](docs/STATUS.md).
+
+## MVI — multiplayer for GTA VI (CYB STUDIO original)
+
+**MVI** is the first multiplayer platform for the Xbox Series title running on a PC compatibility layer. It is CYB STUDIO's own engineering, not adapted from any other project.
+
+- **Server-authoritative world** — the server decides damage, death, respawn, seats and spawns; the client's game is replicated per PC.
+- **Smooth remote players** — copies follow with p50 0.3–0.6 m distance from the true position, no placement jumps, headings in radians, falls prevented.
+- **Shared damage and death** — a hit from one player is measured by the shooter's game and applied authoritatively; the victim dies on every screen and the server respawns him.
+- **Passenger seating** — press F next to another player's car and sit in the free passenger seat; the driver stays at the wheel while he drives you around; press F again to get out.
+- **Discord-native sign-in** — the launcher signs the player in with Discord; servers appear in-app.
+- **Status:** MVI 0.16.13 live with engine 0.63.9 (beta channel, required). Published 13 December 2026. Tested on two PCs the same day.
+
+Launcher and MVI app distribution go through **[discord.gg/cybvi](https://discord.gg/cybvi)**.
 
 ## Engineering evidence
 
@@ -96,7 +111,7 @@ More detail: [docs/EVIDENCE.md](docs/EVIDENCE.md).
 | **Development machine** | NVIDIA GeForce RTX 5060 Ti (8 GB) · AMD Ryzen 5 7600 · 32 GB RAM · Windows 11 |
 | **Objective** | Run on a wide range of Direct3D 12 GPUs from several vendors, and on PCs with much less memory than the development machine |
 
-The Sparse Memory Mirror and the memory governor exist so that ordinary PCs are included. Compatibility is announced in [Discord](https://discord.gg/MFzUYYh4UA) as testing widens.
+The Sparse Memory Mirror and the memory governor exist so that ordinary PCs are included. Compatibility is announced in [Discord](https://discord.gg/cybvi) as testing widens.
 
 ## Roadmap
 
@@ -112,7 +127,7 @@ The Sparse Memory Mirror and the memory governor exist so that ordinary PCs are 
 
 | | |
 |---|---|
-| **Discord** (primary) | **<https://discord.gg/MFzUYYh4UA>** — announcements, progress reports, testing, launcher access, support |
+| **Discord** (primary) | **<https://discord.gg/cybvi>** — announcements, progress reports, testing, launcher access, support |
 | **GitHub** | **<https://github.com/cyb-studio/CYB-VI>** — public documentation, evidence and updates |
 | **PortWatch VI** | Private-build listing request: [portwatch-vi issue #406](https://github.com/4lwayz/portwatch-vi/issues/406) · [details](docs/PORTWATCH.md) |
 
@@ -121,7 +136,7 @@ The Sparse Memory Mirror and the memory governor exist so that ordinary PCs are 
 <details>
 <summary><b>How do I get the launcher?</b></summary>
 
-Through the official [Discord](https://discord.gg/MFzUYYh4UA). Access is verified there, and every launcher release is announced there first.
+Through the official [Discord](https://discord.gg/cybvi). Access is verified there, and every launcher release is announced there first.
 </details>
 
 <details>
@@ -145,7 +160,7 @@ The runtime is based on VIctory (GPL-3.0-or-later). Runtime source and licence n
 <details>
 <summary><b>What frame rate should I expect?</b></summary>
 
-60+ FPS is the target the engineering is aimed at. Results depend on hardware and are reported in Discord as they are measured.
+Native FPS measured on an RTX 5060 Ti on 13 December 2026: average ~28, peaks ~33. With DLSS frame generation 4x, 100–130 FPS presented. The 60+ FPS native figure is the engineering target; results on other hardware will be reported in [Discord](https://discord.gg/cybvi) as community testing lands.
 </details>
 
 <details>
@@ -163,7 +178,7 @@ CYB VI's runtime is built on VIctory, and CYB STUDIO's work is independent engin
 <details>
 <summary><b>How can I help?</b></summary>
 
-Join the **[Discord](https://discord.gg/MFzUYYh4UA)** for test rounds, hardware surveys and feedback. Please never share game files.
+Join the **[Discord](https://discord.gg/cybvi)** for test rounds, hardware surveys and feedback. Please never share game files.
 </details>
 
 ## Legal, credits and independence
@@ -175,7 +190,7 @@ Join the **[Discord](https://discord.gg/MFzUYYh4UA)** for test rounds, hardware 
 
 <p align="center">
   <br>
-  <a href="https://discord.gg/MFzUYYh4UA"><img alt="Join the CYB STUDIO Discord" src="https://img.shields.io/badge/Join%20the%20CYB%20STUDIO%20Discord-fd6e93?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0915"></a>
+  <a href="https://discord.gg/cybvi"><img alt="Join the CYB STUDIO Discord" src="https://img.shields.io/badge/Join%20the%20CYB%20STUDIO%20Discord-fd6e93?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0915"></a>
   <a href="https://github.com/cyb-studio/CYB-VI"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-CYB--VI-9348c2?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0915"></a>
   <br><sub>CYB VI — by CYB STUDIO</sub>
 </p>
